@@ -1,0 +1,1 @@
+Since this is a learning project made by following a set of tutorials, this Wiki will contain brief documentation and notes about updates made throughout the stages of the tutorials.
